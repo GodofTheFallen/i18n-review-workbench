@@ -1,5 +1,7 @@
 # i18n-review-workbench
 
+**English | [简体中文](./README.zh-CN.md)**
+
 A **zero-dependency**, **AI-collaborative** localization and interactive web review workbench for games, mods, and apps using key-value JSON translation files.
 
 Built purely with **Python 3 standard library** + **vanilla HTML/CSS/JS** — no `pip install`, no `npm install`, no build step.
