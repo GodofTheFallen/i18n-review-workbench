@@ -42,7 +42,6 @@ LAST_SYNC: dict[str, Any] | None = None
 # Auth constants
 SESSION_COOKIE_NAME = "i18n_wb_session"
 CSRF_HEADER_NAME = "X-I18N-WB"
-LEGACY_CSRF_HEADER_NAME = "X-Nova-WB"
 SESSION_TTL_SECONDS = 30 * 24 * 3600  # 30 days
 NONCE_TTL_SECONDS = 120
 MAX_NONCES = 500
@@ -643,10 +642,7 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
         return verify_session_token(morsel.value, auth["session_secret"])
 
     def _has_csrf_header(self) -> bool:
-        return (
-            self.headers.get(CSRF_HEADER_NAME) == "1"
-            or self.headers.get(LEGACY_CSRF_HEADER_NAME) == "1"
-        )
+        return self.headers.get(CSRF_HEADER_NAME) == "1"
 
     def _send_json(self, payload: Any, code: int = 200, extra_headers: dict[str, str] | None = None) -> None:
         raw = json.dumps(payload, ensure_ascii=False).encode("utf-8")
