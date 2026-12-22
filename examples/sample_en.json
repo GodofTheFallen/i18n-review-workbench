@@ -1,0 +1,17 @@
+{
+  "_language": "English",
+  "_note": "Synthetic demo strings for i18n-review-workbench. Replace source_json in config.json with your real project file.",
+  "Save": "Save",
+  "Cancel": "Cancel",
+  "Open Workspace": "Open Workspace",
+  "Settings › Appearance": "Settings › Appearance",
+  " · {0} selected": " · {0} selected",
+  "Processed {0} item{1} in {2}s": "Processed {0} item{1} in {2}s",
+  "Formula: {BaseRate} * {Multiplier}": "Formula: {BaseRate} * {Multiplier}",
+  "Batch Export\nExports filtered entries into evenly sized JSON files for AI-assisted translation.": "Batch Export\nExports filtered entries into evenly sized JSON files for AI-assisted translation.",
+  "Apply Preset": "Apply Preset",
+  "Sync completed → {0} updated": "Sync completed → {0} updated",
+  "yyyy-MM-dd HH:mm": "yyyy-MM-dd HH:mm",
+  "^ERR_[A-Z0-9_]+$": "^ERR_[A-Z0-9_]+$",
+  "https://example.com/docs": "https://example.com/docs"
+}

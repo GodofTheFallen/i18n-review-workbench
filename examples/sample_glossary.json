@@ -1,0 +1,48 @@
+{
+  "terms": [
+    {
+      "en": "Workspace",
+      "zh": "工作区",
+      "kind": "project",
+      "group": "Core UI",
+      "status": "approved",
+      "source": "example_glossary",
+      "alternatives": ["工作空间"],
+      "forbidden": ["作业空间"],
+      "note": "Primary container for files and presets."
+    },
+    {
+      "en": "Preset",
+      "zh": "预设",
+      "kind": "project",
+      "group": "Core UI",
+      "status": "pending_review",
+      "source": "example_glossary",
+      "alternatives": ["配置方案"],
+      "forbidden": [],
+      "note": "Reusable configuration bundle."
+    },
+    {
+      "en": "Batch Export",
+      "zh": "批量导出",
+      "kind": "project",
+      "group": "Workflow",
+      "status": "pending_review",
+      "source": "example_glossary",
+      "alternatives": [],
+      "forbidden": [],
+      "note": "Button label; keep concise."
+    },
+    {
+      "en": "Sync",
+      "zh": "同步",
+      "kind": "official",
+      "group": "Reference",
+      "status": "approved",
+      "source": "example_reference",
+      "alternatives": [],
+      "forbidden": ["协同"],
+      "note": "Standard system action term."
+    }
+  ]
+}

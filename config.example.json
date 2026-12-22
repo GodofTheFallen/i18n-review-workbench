@@ -1,0 +1,63 @@
+{
+  "project_name": "Sample App",
+  "workbench_title": "i18n Review Workbench",
+  "source_locale": "en",
+  "target_locale": "zh-CN",
+  "target_language_name": "简体中文",
+  "translators": "Contributor",
+  "source_json": "examples/sample_en.json",
+  "sync_targets": [
+    "data/output/zh-CN.json"
+  ],
+  "reference_dict_json": "data/reference_dict.json",
+  "state_json": "data/review_state.json",
+  "glossary_json": "data/glossary.json",
+  "auth_json": "data/auth.json",
+  "backups_dir": "data/backups",
+  "batches_dir": "data/batches",
+  "public_url": "",
+  "export_meta_fields": {
+    "_language": "简体中文",
+    "_translators": "Contributor"
+  },
+  "skip_source_key_prefixes": [
+    "_"
+  ],
+  "validation": {
+    "placeholder_regex": "\\{\\d+\\}",
+    "named_placeholder_regex": "\\{[A-Za-z_][A-Za-z0-9_]*\\}",
+    "allow_omitting_attached_suffix_placeholders": true,
+    "attached_suffix_regex": "[A-Za-z](\\{\\d+\\})",
+    "layout_symbols": [
+      "·",
+      "›",
+      "✓",
+      "▶",
+      "×",
+      "→",
+      "★"
+    ],
+    "check_leading_trailing_spaces": true
+  },
+  "keep_original_patterns": [
+    "^\\^",
+    "^https?://"
+  ],
+  "keep_original_exact": [],
+  "date_format_defaults": {
+    "yyyy-MM-dd": "yyyy-MM-dd",
+    "yyyy-MM-dd HH:mm": "yyyy-MM-dd HH:mm"
+  },
+  "glossary_kinds": [
+    {
+      "id": "project",
+      "label": "项目专有术语"
+    },
+    {
+      "id": "official",
+      "label": "官方参考术语"
+    }
+  ],
+  "modules": [],
+  "audit_ignore_exact_keys": []
+}

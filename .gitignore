@@ -1,0 +1,20 @@
+# Runtime state, credentials, extracted dictionaries, backups, and batches
+/data/
+
+# Local project configuration (copy config.example.json -> config.json)
+/config.json
+/*.local.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
